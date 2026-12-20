@@ -53,6 +53,7 @@
   --mv-font-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
   --mv-font-hand:  ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
   --mv-font-mono:  ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; /* @kind font */
+  --mv-font-display: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; /* @kind font */ /* a caritas.rip címbetűje; a webfont csak ott töltődik, ahol a lap a saját `fonts.css`-ét adja (rip-invitation-wizard) */
   --mv-radius: 10px; /* @kind radius */
   --mv-reading-width: 72rem; /* @kind spacing */ /* desktop olvasási és űrlap-munkaterület */
 
