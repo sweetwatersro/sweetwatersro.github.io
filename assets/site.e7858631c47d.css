@@ -58,7 +58,7 @@
   --mv-reading-width: 72rem; /* @kind spacing */ /* desktop olvasási és űrlap-munkaterület */
 
   /* ── 3. Gamifikáció-játékréteg (--mv-game-*) — token-BŐVÍTÉS (`game-badges` → "The badge catalogue is repository-defined, role-scoped, and every award is append-only",
-     `game-layer` → "Challenges and the badge collection stand behind the challenges flag") ──
+     `feature-flags` → "A retired flag key never returns") ──
      Az RM-029 játékfelület (streak-jelző, jelvény-gyűjtemény, kihívás-kártya)
      saját, játékosabb rétege a dex-alap fölött: típusszínek (megfigyelés = zöld,
      kitartás/lánc = kék, mérföldkő/ritka/páros = lila), egy „csillanás" a
