@@ -31,7 +31,6 @@
  */
 
 /* A Központ krétatáblájának kézírása (`game-home-board`; a licence: `/fonts/OFL.txt`). A betűt a `--mv-font-chalk` token viszi. */
-@font-face { font-family: "Mansalva"; src: url("/fonts/mansalva-hu.woff2") format("woff2"); font-display: swap; }
 
 :root {
 
