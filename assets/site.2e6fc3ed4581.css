@@ -30,6 +30,9 @@
  * .claude/rules/design-system.md).
  */
 
+/* A Központ krétatáblájának kézírása (`game-home-board`; a licence: `/fonts/OFL.txt`). A betűt a `--mv-font-chalk` token viszi. */
+@font-face { font-family: "Mansalva"; src: url("/fonts/mansalva-hu.woff2") format("woff2"); font-display: swap; }
+
 :root {
 
   /* ── 1. Caritas brand tokenek — világos (dex, nappal) ── */
@@ -49,7 +52,7 @@
   --mv-warn:       #D9891E; /* @kind color */ /* semantic: warning (amber)      */
   --mv-crit:       #DB4437; /* @kind color */ /* semantic: critical (red)       */
 
-  /* type + scale (system stacks: the CSP-safe path — no webfont) */
+  /* type + scale (system stacks; az egyetlen webfont a krétatábláé: `--mv-font-chalk`) */
   --mv-font-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
   --mv-font-hand:  ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
   --mv-font-mono:  ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; /* @kind font */
@@ -73,6 +76,19 @@
   --mv-game-rare-deep:   var(--mv-pitaya-deep); /* @kind color */
   --mv-game-shine:       var(--mv-warn); /* @kind color */
   --mv-game-radius:      14px; /* @kind radius */
+
+  /* A Központ közös krétatáblája (`game-home-board`; kozpont-chalkboard D9): egy fizikai fekete tábla színe nem függ a
+     szoba fényétől, ezért mindkét témában ugyanaz, és csak itt áll. */
+  --mv-font-chalk:       "Mansalva", var(--mv-font-hand); /* @kind font */ /* a tábla kézírása; a fájlja `/fonts/mansalva-hu.woff2` (SIL OFL 1.1) */
+  --mv-board-face:       oklch(0.225 0.006 220); /* @kind color */
+  --mv-board-wood:       oklch(0.2 0.006 60); /* @kind color */
+  --mv-board-wood-hi:    oklch(0.34 0.008 60); /* @kind color */
+  --mv-board-wood-lo:    oklch(0.15 0.008 60); /* @kind color */
+  --mv-board-chalk:      oklch(0.96 0.008 95); /* @kind color */
+  --mv-board-chalk-soft: oklch(0.76 0.008 95); /* @kind color */
+  --mv-board-star:       oklch(0.88 0.13 92); /* @kind color */
+  --mv-board-magnet:     oklch(0.93 0.01 230); /* @kind color */
+  --mv-board-shade:      oklch(0 0 0); /* @kind color */
   --mv-game-radius-sm:   9px; /* @kind radius */
 
 
