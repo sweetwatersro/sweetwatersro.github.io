@@ -32,6 +32,11 @@
 
 /* A Központ krétatáblájának kézírása (`game-home-board`; a licence: `/fonts/OFL.txt`). A betűt a `--mv-font-chalk` token viszi. */
 
+/* Az alkalmazás saját betűje minden készüléken (`design-system` → "The application draws its text in its own typeface on
+   every platform"): IBM Plex Sans a szövegé, IBM Plex Mono az adaté és a terminálé. A fájlok a
+   `@fontsource-variable/ibm-plex-sans` és a `@fontsource/ibm-plex-mono` 6.0.0-s csomagjából valók, a `unicode-range` is;
+   a licencük: `/fonts/OFL.txt`. */
+
 :root {
 
   /* ── 1. Caritas brand tokenek — világos (dex, nappal) ── */
@@ -51,10 +56,10 @@
   --mv-warn:       #D9891E; /* @kind color */ /* semantic: warning (amber)      */
   --mv-crit:       #DB4437; /* @kind color */ /* semantic: critical (red)       */
 
-  /* type + scale (system stacks; az egyetlen webfont a krétatábláé: `--mv-font-chalk`) */
-  --mv-font-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
-  --mv-font-hand:  ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
-  --mv-font-mono:  ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; /* @kind font */
+  /* type + scale (elöl az alkalmazás saját betűje, mögötte a rendszer-stack tartaléknak) */
+  --mv-font-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
+  --mv-font-hand:  "IBM Plex Sans", ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; /* @kind font */
+  --mv-font-mono:  "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; /* @kind font */
   --mv-font-display: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; /* @kind font */ /* a caritas.rip címbetűje; a webfont csak ott töltődik, ahol a lap a saját `fonts.css`-ét adja (rip-invitation-wizard) */
   --mv-radius: 10px; /* @kind radius */
   --mv-reading-width: 72rem; /* @kind spacing */ /* desktop olvasási és űrlap-munkaterület */
