@@ -25,7 +25,7 @@
  *      invertálás). Az UI SDK komponensei ezekből a tokenekből témázódnak
  *      (tulajdonosi döntés, 2026-11-13); idegen változó-leképezés nincs.
  *
- * Vizuális referencia: design/mesa-verde-design-v0.html.
+ * Vizuális referencia: .design-sync/pages/brand-handbook.html.
  * A repó minden UI-ja ezeken a tokeneken keresztül stílusozódik (lásd
  * .claude/rules/design-system.md).
  */
