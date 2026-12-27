@@ -189,9 +189,7 @@
      A mobil króm EGY sor a kijelző TETEJÉN: a HUD (`pwa-shell` → "The mobile
      chrome is the HUD, one fixed row of dots, account block and network
      indicator"). A magassága a sor plusz a felső biztonsági sáv; a cella
-     ebből számol, a rétegek (pop-up kártya, felület) ez alatt kezdődnek. A
-     korábbi alsó króm tokenjei (`--mv-mast-safe`, `--mv-chrome-h`,
-     `--mv-mast-inline`) a krómmal együtt KIVEZETVE. */
+     ebből számol, a rétegek (pop-up kártya, felület) ez alatt kezdődnek. */
   --mv-hud-h: calc(var(--mv-mast-h) + env(safe-area-inset-top, 0px)); /* @kind spacing */
 
   /* A mobil ALSÓ SÁV (mobile-nav-basics, 2026-11-08): Központ · a rögzítő
