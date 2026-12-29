@@ -228,12 +228,12 @@
     var(--mv-rail-w) + var(--mv-list-w) + 2 * 20rem + var(--mv-space-3) + 2 * var(--mv-space-4)
   ); /* @kind spacing */
 
-  /* ── indító- és betöltőképernyő (`design-artwork-assets` → "The splash artwork is an artwork asset framed by orientation, never re-cropped by hand") ──────────────────────────────
+  /* ── indító- és betöltőképernyő (`design-system` → "The splash artwork is an artwork asset framed by orientation, never re-cropped by hand") ──────────────────────────────
      A képernyő kerete mindkét témában SÖTÉT (a mű nappali kerti képe fölött),
      ezért a rajta álló szöveg mindkét témában világos — ez ugyanaz a szűk
      mintázat, mint a `--mv-on-primary`, nem naiv invertálás. Az
      alapszín a natív indítóképpel KÖZÖS érték: a manifest `background_color`
-     ugyanez, hogy az átadás ne villantson harmadik színt (`splash-screen` → "The native splash hands over to the app's own without a colour flash"). A fátyol
+     ugyanez, hogy az átadás ne villantson harmadik színt (`pwa-shell` → "The native splash hands over to the app's own without a colour flash"). A fátyol
      csak sötét témában tompít; nappal átlátszó — a mű sosem invertálódik. */
   --mv-splash-ground: #123021; /* @kind color */
   --mv-splash-ink:    #FFFFFF; /* @kind color */
@@ -276,7 +276,7 @@
   --mv-stage-panel:      #FFFFFF; /* @kind color */
   --mv-stage-panel-ink:  #1B1F2A; /* @kind color */
 
-  /* ── macOS-mockupok (`install-guide` → "Every step carries a generated illustration with exactly one highlight") ──────────────────────────────────────────
+  /* ── macOS-mockupok (`install-registry` → "Every step carries a generated illustration with exactly one highlight") ──────────────────────────────────────────
      A telepítési útmutató lépés-képei GENERÁLT SVG-mockupok (nem képernyőkép,
      D14): asztal (`desk`), ablak (`window`), ablak-króm (`chrome`), hajszálvonal
      (`edge`) és halk kitöltés (`shade`). Mindkét téma kézzel hangolt, hogy a
@@ -326,7 +326,7 @@
     --mv-on-primary: #0C1A12;
     --mv-on-accent: #17122A;
     --mv-on-critical: #2A0F0C;
-    /* A mű nem invertálódik: sötétebb keret + nagyon halvány fátyol (`design-artwork-assets` → "The splash artwork is an artwork asset framed by orientation, never re-cropped by hand"). */
+    /* A mű nem invertálódik: sötétebb keret + nagyon halvány fátyol (`design-system` → "The splash artwork is an artwork asset framed by orientation, never re-cropped by hand"). */
     --mv-splash-ground: #0B1A12;
     --mv-splash-ink:    #FFFFFF;
     --mv-splash-scrim:  rgb(0 0 0 / 14%);
@@ -340,7 +340,7 @@
     --mv-stage-floor:      #16292A;
     --mv-stage-panel:      #1B1E29;
     --mv-stage-panel-ink:  #E9ECF5;
-    /* A mockup éjjel sötét asztalon, sötét ablakkal (`install-guide` → "Every step carries a generated illustration with exactly one highlight"). */
+    /* A mockup éjjel sötét asztalon, sötét ablakkal (`install-registry` → "Every step carries a generated illustration with exactly one highlight"). */
     --mv-os-chrome: #2A2F3D;
     --mv-os-window: #1E222E;
     --mv-os-edge:   #3C4354;
