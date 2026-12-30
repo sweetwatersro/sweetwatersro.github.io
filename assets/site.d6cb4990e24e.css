@@ -263,19 +263,6 @@
   --mv-finder:     #101418; /* @kind color */
   --mv-finder-ink: #FFFFFF; /* @kind color */
 
-  /* ── kérdés-színpad (`sponsor-questions` → "The question view is a pixel-art stage with one structure for every question") ──────────────────────────────────────────
-     A jelenet reflektorfényes színpad: felül a fényforrás (`spot`), hátul a
-     háttér (`far`), lent a padló (`floor`), rajta a párbeszéd-panel
-     (`panel`/`panel-ink`). MINDKÉT téma kézzel hangolt — nappal világos
-     színpad sötét tintával, éjjel sötét színpad világos tintával —, tehát a
-     jelenet sosem naiv invertálás. A `--mv-stage-*` a jelenet EGYETLEN
-     szín-forrása: beégetett érték a komponens-CSS-ben nem áll (D-22). */
-  --mv-stage-spot:       #FFFFFF; /* @kind color */
-  --mv-stage-far:        #DCE6DE; /* @kind color */
-  --mv-stage-floor:      #C9D8CD; /* @kind color */
-  --mv-stage-panel:      #FFFFFF; /* @kind color */
-  --mv-stage-panel-ink:  #1B1F2A; /* @kind color */
-
   /* ── macOS-mockupok (`install-registry` → "Every step carries a generated illustration with exactly one highlight") ──────────────────────────────────────────
      A telepítési útmutató lépés-képei GENERÁLT SVG-mockupok (nem képernyőkép,
      D14): asztal (`desk`), ablak (`window`), ablak-króm (`chrome`), hajszálvonal
@@ -334,12 +321,6 @@
     /* A kereső éjjel is a kamerakép helye: sötét felület, világos tinta. */
     --mv-finder:     #0B0E12;
     --mv-finder-ink: #FFFFFF;
-    /* A színpad éjjel sötét, a panel tintája világos (`sponsor-questions` → "The question view is a pixel-art stage with one structure for every question"). */
-    --mv-stage-spot:       #25453A;
-    --mv-stage-far:        #0E1A1B;
-    --mv-stage-floor:      #16292A;
-    --mv-stage-panel:      #1B1E29;
-    --mv-stage-panel-ink:  #E9ECF5;
     /* A mockup éjjel sötét asztalon, sötét ablakkal (`install-registry` → "Every step carries a generated illustration with exactly one highlight"). */
     --mv-os-chrome: #2A2F3D;
     --mv-os-window: #1E222E;
@@ -367,8 +348,6 @@
   --mv-splash-ground:#123021; --mv-splash-ink:#FFFFFF; --mv-splash-scrim:transparent;
   --mv-viewer-scrim:rgb(16 22 20 / 94%);
   --mv-finder:#101418; --mv-finder-ink:#FFFFFF;
-  --mv-stage-spot:#FFFFFF; --mv-stage-far:#DCE6DE; --mv-stage-floor:#C9D8CD;
-  --mv-stage-panel:#FFFFFF; --mv-stage-panel-ink:#1B1F2A;
   --mv-os-chrome:#F2F3F6; --mv-os-window:#FFFFFF; --mv-os-edge:#C9CDD8;
   --mv-os-desk:#DCE6DE; --mv-os-shade:#E9EBF0;
   --mv-sheet-shadow: 6px 8px 0 rgb(0 0 0 / 10%);
@@ -384,8 +363,6 @@
   --mv-splash-ground:#0B1A12; --mv-splash-ink:#FFFFFF; --mv-splash-scrim:rgb(0 0 0 / 14%);
   --mv-viewer-scrim:rgb(4 8 6 / 96%);
   --mv-finder:#0B0E12; --mv-finder-ink:#FFFFFF;
-  --mv-stage-spot:#25453A; --mv-stage-far:#0E1A1B; --mv-stage-floor:#16292A;
-  --mv-stage-panel:#1B1E29; --mv-stage-panel-ink:#E9ECF5;
   --mv-os-chrome:#2A2F3D; --mv-os-window:#1E222E; --mv-os-edge:#3C4354;
   --mv-os-desk:#16292A; --mv-os-shade:#252A38;
   --mv-sheet-shadow: 6px 8px 0 rgb(0 0 0 / 45%);
